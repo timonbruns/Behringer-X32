@@ -1,6 +1,9 @@
 {
   "domain": "x32_osc",
   "name": "X32 OSC Tools",
+  "after_dependencies": [
+    "frontend"
+  ],
   "codeowners": [
     "@timonbruns"
   ],
@@ -8,9 +11,6 @@
   "dependencies": [
     "http",
     "websocket_api"
-  ],
-  "after_dependencies": [
-    "frontend"
   ],
   "documentation": "https://github.com/timonbruns/Behringer-X32",
   "iot_class": "local_push",
