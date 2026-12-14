@@ -1,7 +1,7 @@
 """Konstanten für X32 OSC Tools."""
 
 DOMAIN = "x32_osc"
-VERSION = "0.2.4"
+VERSION = "0.2.5"
 
 DEFAULT_PORT = 10023
 
