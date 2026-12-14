@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Behringer X32 (OSC Tools)",
+        "data": {
+          "name": "Name",
+          "host": "IP-Adresse des X32",
+          "port": "OSC-Port",
+          "vocal_channels": "Vocal-Slots (Kanäle, z. B. 11-16)",
+          "send_channels": "Kanäle mit Monitor-Sends (z. B. 1-16)",
+          "monitor_buses": "Monitor-Busse (z. B. 1-3)",
+          "include_fader": "Preset enthält Kanalfader",
+          "include_sends": "Preset enthält alle Bus-Sends (Monitore + FX)",
+          "include_gain": "Preset enthält Headamp-Gain",
+          "headamp_offset": "Headamp-Offset (0 = lokale Eingänge, 32 = AES50 A)",
+          "instrument_channels": "Band-Kanäle mit Name/Farbe/Preset (z. B. 1-10)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "X32 antwortet nicht auf /info (IP, Netz, UDP 10023 prüfen)",
+      "invalid_range": "Ungültige Angabe – Format z. B. 1-16 oder 1,2,3"
+    },
+    "abort": {
+      "already_configured": "Dieses X32 ist bereits eingerichtet"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "X32 OSC Tools – Optionen",
+        "data": {
+          "vocal_channels": "Vocal-Slots (Kanäle, z. B. 11-16)",
+          "send_channels": "Kanäle mit Monitor-Sends (z. B. 1-16)",
+          "monitor_buses": "Monitor-Busse (z. B. 1-3)",
+          "include_fader": "Preset enthält Kanalfader",
+          "include_sends": "Preset enthält alle Bus-Sends (Monitore + FX)",
+          "include_gain": "Preset enthält Headamp-Gain",
+          "headamp_offset": "Headamp-Offset (0 = lokale Eingänge, 32 = AES50 A)",
+          "instrument_channels": "Band-Kanäle mit Name/Farbe/Preset (z. B. 1-10)"
+        }
+      }
+    },
+    "error": {
+      "invalid_range": "Ungültige Angabe – Format z. B. 1-16 oder 1,2,3"
+    }
+  }
+}

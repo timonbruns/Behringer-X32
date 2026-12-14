@@ -1,0 +1,301 @@
+# Lovelace-Dashboard (YAML-Modus oder Raw-Konfigurationseditor)
+# Benötigt: Integration x32_osc aus diesem Repository
+# Beispielbelegung: CH1-10 Band, CH11-16 Gesang (Voc 1-6), Bus 1-3 Monitore, DCA1 Instrumente, DCA2 Gesang, DCA4 Drums
+# Entity-IDs der Preset-/Namens-Entitäten gehen von dem Gerätenamen "X32 OSC" aus.
+
+# Für Sänger auf der Bühne: eine Seite pro Monitor-Bus, hochkant auf 12,9" ohne Scrollen.
+# Achtung: Der Mute ist der Kanal-Mute des Pults und wirkt auch auf die Hauptanlage.
+
+title: X32 Monitore
+views:
+- title: Mon 1
+  path: mon-1
+  type: panel
+  cards:
+  - type: custom:x32-monitor-card
+    title: Monitor 1
+    master:
+      entity: number.x32_bus01_fader
+      mute: switch.x32_bus01_on
+      name: Gesamtlautstärke
+    rows:
+    - entity: number.x32_osc_ch01_bus_01_send
+      mute: switch.x32_ch01_on
+      name: Piano L
+      icon: mdi:piano
+      group: inst
+    - entity: number.x32_osc_ch02_bus_01_send
+      mute: switch.x32_ch02_on
+      name: Piano R
+      icon: mdi:piano
+      group: inst
+    - entity: number.x32_osc_ch03_bus_01_send
+      mute: switch.x32_ch03_on
+      name: E-Bass
+      icon: mdi:guitar-electric
+      group: inst
+    - entity: number.x32_osc_ch04_bus_01_send
+      mute: switch.x32_ch04_on
+      name: E-Git
+      icon: mdi:guitar-electric
+      group: inst
+    - entity: number.x32_osc_ch05_bus_01_send
+      mute: switch.x32_ch05_on
+      name: Git 1
+      icon: mdi:guitar-acoustic
+      group: inst
+    - entity: number.x32_osc_ch06_bus_01_send
+      mute: switch.x32_ch06_on
+      name: Git 2
+      icon: mdi:guitar-acoustic
+      group: inst
+    - entity: number.x32_osc_ch07_bus_01_send
+      mute: switch.x32_ch07_on
+      name: Bass Drum
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch08_bus_01_send
+      mute: switch.x32_ch08_on
+      name: Snare
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch09_bus_01_send
+      mute: switch.x32_ch09_on
+      name: Overhead
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch10_bus_01_send
+      mute: switch.x32_ch10_on
+      name: Cajon
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch11_bus_01_send
+      mute: switch.x32_ch11_on
+      name: Voc 1
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch12_bus_01_send
+      mute: switch.x32_ch12_on
+      name: Voc 2
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch13_bus_01_send
+      mute: switch.x32_ch13_on
+      name: Voc 3
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch14_bus_01_send
+      mute: switch.x32_ch14_on
+      name: Voc 4
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch15_bus_01_send
+      mute: switch.x32_ch15_on
+      name: Voc 5
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch16_bus_01_send
+      mute: switch.x32_ch16_on
+      name: Voc 6
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+- title: Mon 2
+  path: mon-2
+  type: panel
+  cards:
+  - type: custom:x32-monitor-card
+    title: Monitor 2
+    master:
+      entity: number.x32_bus02_fader
+      mute: switch.x32_bus02_on
+      name: Gesamtlautstärke
+    rows:
+    - entity: number.x32_osc_ch01_bus_02_send
+      mute: switch.x32_ch01_on
+      name: Piano L
+      icon: mdi:piano
+      group: inst
+    - entity: number.x32_osc_ch02_bus_02_send
+      mute: switch.x32_ch02_on
+      name: Piano R
+      icon: mdi:piano
+      group: inst
+    - entity: number.x32_osc_ch03_bus_02_send
+      mute: switch.x32_ch03_on
+      name: E-Bass
+      icon: mdi:guitar-electric
+      group: inst
+    - entity: number.x32_osc_ch04_bus_02_send
+      mute: switch.x32_ch04_on
+      name: E-Git
+      icon: mdi:guitar-electric
+      group: inst
+    - entity: number.x32_osc_ch05_bus_02_send
+      mute: switch.x32_ch05_on
+      name: Git 1
+      icon: mdi:guitar-acoustic
+      group: inst
+    - entity: number.x32_osc_ch06_bus_02_send
+      mute: switch.x32_ch06_on
+      name: Git 2
+      icon: mdi:guitar-acoustic
+      group: inst
+    - entity: number.x32_osc_ch07_bus_02_send
+      mute: switch.x32_ch07_on
+      name: Bass Drum
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch08_bus_02_send
+      mute: switch.x32_ch08_on
+      name: Snare
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch09_bus_02_send
+      mute: switch.x32_ch09_on
+      name: Overhead
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch10_bus_02_send
+      mute: switch.x32_ch10_on
+      name: Cajon
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch11_bus_02_send
+      mute: switch.x32_ch11_on
+      name: Voc 1
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch12_bus_02_send
+      mute: switch.x32_ch12_on
+      name: Voc 2
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch13_bus_02_send
+      mute: switch.x32_ch13_on
+      name: Voc 3
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch14_bus_02_send
+      mute: switch.x32_ch14_on
+      name: Voc 4
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch15_bus_02_send
+      mute: switch.x32_ch15_on
+      name: Voc 5
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch16_bus_02_send
+      mute: switch.x32_ch16_on
+      name: Voc 6
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+- title: Mon 3
+  path: mon-3
+  type: panel
+  cards:
+  - type: custom:x32-monitor-card
+    title: Monitor 3
+    master:
+      entity: number.x32_bus03_fader
+      mute: switch.x32_bus03_on
+      name: Gesamtlautstärke
+    rows:
+    - entity: number.x32_osc_ch01_bus_03_send
+      mute: switch.x32_ch01_on
+      name: Piano L
+      icon: mdi:piano
+      group: inst
+    - entity: number.x32_osc_ch02_bus_03_send
+      mute: switch.x32_ch02_on
+      name: Piano R
+      icon: mdi:piano
+      group: inst
+    - entity: number.x32_osc_ch03_bus_03_send
+      mute: switch.x32_ch03_on
+      name: E-Bass
+      icon: mdi:guitar-electric
+      group: inst
+    - entity: number.x32_osc_ch04_bus_03_send
+      mute: switch.x32_ch04_on
+      name: E-Git
+      icon: mdi:guitar-electric
+      group: inst
+    - entity: number.x32_osc_ch05_bus_03_send
+      mute: switch.x32_ch05_on
+      name: Git 1
+      icon: mdi:guitar-acoustic
+      group: inst
+    - entity: number.x32_osc_ch06_bus_03_send
+      mute: switch.x32_ch06_on
+      name: Git 2
+      icon: mdi:guitar-acoustic
+      group: inst
+    - entity: number.x32_osc_ch07_bus_03_send
+      mute: switch.x32_ch07_on
+      name: Bass Drum
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch08_bus_03_send
+      mute: switch.x32_ch08_on
+      name: Snare
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch09_bus_03_send
+      mute: switch.x32_ch09_on
+      name: Overhead
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch10_bus_03_send
+      mute: switch.x32_ch10_on
+      name: Cajon
+      icon: mdi:music-circle
+      group: drums
+    - entity: number.x32_osc_ch11_bus_03_send
+      mute: switch.x32_ch11_on
+      name: Voc 1
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch12_bus_03_send
+      mute: switch.x32_ch12_on
+      name: Voc 2
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch13_bus_03_send
+      mute: switch.x32_ch13_on
+      name: Voc 3
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch14_bus_03_send
+      mute: switch.x32_ch14_on
+      name: Voc 4
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch15_bus_03_send
+      mute: switch.x32_ch15_on
+      name: Voc 5
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true
+    - entity: number.x32_osc_ch16_bus_03_send
+      mute: switch.x32_ch16_on
+      name: Voc 6
+      icon: mdi:microphone
+      group: voc
+      channel_name_first: true

@@ -1,0 +1,107 @@
+set:
+  fields:
+    address:
+      required: true
+      example: /ch/11/mix/fader
+      selector:
+        text:
+    value:
+      required: true
+      example: 0.75
+      selector:
+        text:
+    type:
+      default: f
+      selector:
+        select:
+          options: ["f", "i", "s"]
+    entry_id:
+      selector:
+        config_entry:
+          integration: x32_osc
+save_preset:
+  fields:
+    channel:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 32
+    name:
+      required: true
+      selector:
+        text:
+    entry_id:
+      selector:
+        config_entry:
+          integration: x32_osc
+apply_preset:
+  fields:
+    channel:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 32
+    name:
+      required: true
+      selector:
+        text:
+    entry_id:
+      selector:
+        config_entry:
+          integration: x32_osc
+delete_preset:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    entry_id:
+      selector:
+        config_entry:
+          integration: x32_osc
+rename_preset:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    new_name:
+      required: true
+      selector:
+        text:
+    entry_id:
+      selector:
+        config_entry:
+          integration: x32_osc
+list_presets:
+  fields:
+    entry_id:
+      selector:
+        config_entry:
+          integration: x32_osc
+get:
+  fields:
+    address:
+      required: true
+      example: "/ch/11/config/name"
+      selector:
+        text:
+          multiple: true
+    entry_id:
+      selector:
+        config_entry:
+          integration: x32_osc
+diagnose_gain:
+  fields:
+    channel:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 32
+    entry_id:
+      selector:
+        config_entry:
+          integration: x32_osc

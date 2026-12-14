@@ -1,0 +1,51 @@
+# Lovelace-Dashboard (YAML-Modus oder Raw-Konfigurationseditor)
+# Benötigt: Integration x32_osc aus diesem Repository
+# Beispielbelegung: CH1-10 Band, CH11-16 Gesang (Voc 1-6), Bus 1-3 Monitore, DCA1 Instrumente, DCA2 Gesang, DCA4 Drums
+# Entity-IDs der Preset-/Namens-Entitäten gehen von dem Gerätenamen "X32 OSC" aus.
+
+# Gesang: Voc 1-6 (CH11-16) mit Preset, Name, Farbe, Meter + Preset-Verwaltung, hochkant auf 11" ohne Scrollen.
+
+title: X32 Presets
+views:
+- title: Gesang
+  path: presets
+  type: panel
+  cards:
+  - type: custom:x32-vocal-card
+- title: Band
+  path: band
+  type: panel
+  cards:
+  - type: custom:x32-vocal-card
+    compact: true
+    slots:
+    - name: Piano L
+      channel: 1
+      prefix: x32_osc_ch01
+    - name: Piano R
+      channel: 2
+      prefix: x32_osc_ch02
+    - name: E-Bass
+      channel: 3
+      prefix: x32_osc_ch03
+    - name: E-Git
+      channel: 4
+      prefix: x32_osc_ch04
+    - name: Git 1
+      channel: 5
+      prefix: x32_osc_ch05
+    - name: Git 2
+      channel: 6
+      prefix: x32_osc_ch06
+    - name: Bass Drum
+      channel: 7
+      prefix: x32_osc_ch07
+    - name: Snare
+      channel: 8
+      prefix: x32_osc_ch08
+    - name: Overhead
+      channel: 9
+      prefix: x32_osc_ch09
+    - name: Cajon
+      channel: 10
+      prefix: x32_osc_ch10

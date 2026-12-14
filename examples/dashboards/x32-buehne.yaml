@@ -1,0 +1,140 @@
+# Lovelace-Dashboard (YAML-Modus oder Raw-Konfigurationseditor)
+# Benötigt: Integration x32_osc aus diesem Repository
+# Beispielbelegung: CH1-10 Band, CH11-16 Gesang (Voc 1-6), Bus 1-3 Monitore, DCA1 Instrumente, DCA2 Gesang, DCA4 Drums
+# Entity-IDs der Preset-/Namens-Entitäten gehen von dem Gerätenamen "X32 OSC" aus.
+
+title: X32 Bühne
+views:
+- title: Bedienung
+  path: bedienung
+  type: sections
+  max_columns: 3
+  sections:
+  - type: grid
+    cards:
+    - type: custom:x32-mixer-card
+      title: Gesamt
+      rows:
+      - entity: number.x32_main_fader
+        name: Main LR
+        icon: mdi:speaker
+        mute: switch.x32_main_on
+      - entity: number.x32_dca1_fader
+        name: Instrumente
+        icon: mdi:guitar-acoustic
+        mute: switch.x32_dca1_on
+      - entity: number.x32_dca4_fader
+        name: Drums
+        icon: mdi:music-circle
+        mute: switch.x32_dca4_on
+      - entity: number.x32_dca2_fader
+        name: Gesang
+        icon: mdi:microphone-variant
+        mute: switch.x32_dca2_on
+  - type: grid
+    cards:
+    - type: custom:x32-mixer-card
+      title: Gesang
+      rows:
+      - entity: number.x32_ch11_fader
+        name: Voc 1
+        icon: mdi:microphone
+        mute: switch.x32_ch11_on
+        label_entity: text.x32_osc_voc_1_kanalname
+      - entity: number.x32_ch12_fader
+        name: Voc 2
+        icon: mdi:microphone
+        mute: switch.x32_ch12_on
+        label_entity: text.x32_osc_voc_2_kanalname
+      - entity: number.x32_ch13_fader
+        name: Voc 3
+        icon: mdi:microphone
+        mute: switch.x32_ch13_on
+        label_entity: text.x32_osc_voc_3_kanalname
+      - entity: number.x32_ch14_fader
+        name: Voc 4
+        icon: mdi:microphone
+        mute: switch.x32_ch14_on
+        label_entity: text.x32_osc_voc_4_kanalname
+      - entity: number.x32_ch15_fader
+        name: Voc 5
+        icon: mdi:microphone
+        mute: switch.x32_ch15_on
+        label_entity: text.x32_osc_voc_5_kanalname
+      - entity: number.x32_ch16_fader
+        name: Voc 6
+        icon: mdi:microphone
+        mute: switch.x32_ch16_on
+        label_entity: text.x32_osc_voc_6_kanalname
+  - type: grid
+    cards:
+    - type: custom:x32-mixer-card
+      title: Monitore (Gesamtpegel)
+      rows:
+      - entity: number.x32_bus01_fader
+        name: Mon 1
+        icon: mdi:speaker-wireless
+        mute: switch.x32_bus01_on
+      - entity: number.x32_bus02_fader
+        name: Mon 2
+        icon: mdi:speaker-wireless
+        mute: switch.x32_bus02_on
+      - entity: number.x32_bus03_fader
+        name: Mon 3
+        icon: mdi:speaker-wireless
+        mute: switch.x32_bus03_on
+- title: Band
+  path: band
+  type: sections
+  max_columns: 2
+  sections:
+  - type: grid
+    cards:
+    - type: custom:x32-mixer-card
+      title: Keys & Saiten
+      rows:
+      - entity: number.x32_ch01_fader
+        name: Piano L
+        icon: mdi:piano
+        mute: switch.x32_ch01_on
+      - entity: number.x32_ch02_fader
+        name: Piano R
+        icon: mdi:piano
+        mute: switch.x32_ch02_on
+      - entity: number.x32_ch03_fader
+        name: E-Bass
+        icon: mdi:guitar-electric
+        mute: switch.x32_ch03_on
+      - entity: number.x32_ch04_fader
+        name: E-Git
+        icon: mdi:guitar-electric
+        mute: switch.x32_ch04_on
+      - entity: number.x32_ch05_fader
+        name: Git 1
+        icon: mdi:guitar-acoustic
+        mute: switch.x32_ch05_on
+      - entity: number.x32_ch06_fader
+        name: Git 2
+        icon: mdi:guitar-acoustic
+        mute: switch.x32_ch06_on
+  - type: grid
+    cards:
+    - type: custom:x32-mixer-card
+      title: Drums
+      rows:
+      - entity: number.x32_ch07_fader
+        name: Bass Drum
+        icon: mdi:music-circle
+        mute: switch.x32_ch07_on
+      - entity: number.x32_ch08_fader
+        name: Snare
+        icon: mdi:music-circle
+        mute: switch.x32_ch08_on
+      - entity: number.x32_ch09_fader
+        name: Overhead
+        icon: mdi:music-circle
+        mute: switch.x32_ch09_on
+      - entity: number.x32_ch10_fader
+        name: Cajon
+        icon: mdi:music-circle
+        mute: switch.x32_ch10_on
